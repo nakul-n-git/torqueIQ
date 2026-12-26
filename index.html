@@ -472,10 +472,6 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
   .panel, .kpi, .hero { box-shadow: none !important; border: 1px solid #ccc !important; }
 }
 </style>
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
-  <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <meta name="theme-color" content="#6d28d9">
 </head>
 <body>
 <div class="app">
@@ -3779,14 +3775,5 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
   }, true);
 })();
 </script>
-
-<script>
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch(() => {});
-  });
-}
-</script>
-
 </body>
 </html>
